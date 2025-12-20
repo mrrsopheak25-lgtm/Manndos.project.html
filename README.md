@@ -45,10 +45,7 @@ The website is deployed using **GitHub Pages**.
 **Sok Sopheak**
 
 ---
-
-## 📄 License
-This project is for **educational purposes**.
-## 📸 Screenshots
+## 📌 Sections
 
 ### 🏠 Home
 ![Home](pic/home.png)
@@ -57,5 +54,8 @@ This project is for **educational purposes**.
 ![Pets](pic/pets.png)
 
 ### 💳 Payment
+![Payment](pic/payment.png)
+
+ayment
 ![Payment](pic/payment.png)
 
