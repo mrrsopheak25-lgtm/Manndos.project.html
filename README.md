@@ -48,14 +48,14 @@ The website is deployed using **GitHub Pages**.
 ## 📌 Sections
 
 ### 🏠 Home
-![Home](pic/home.png)
+![Home](home.png)
 
 ### 🐶 Pets
-![Pets](pic/pets.png)
+![Pets](pets.png)
 
 ### 💳 Payment
-![Payment](pic/payment.png)
+![Payment](payment.png)
 
 ayment
-![Payment](pic/payment.png)
+![Payment](payment.png)
 
