@@ -45,17 +45,6 @@ The website is deployed using **GitHub Pages**.
 **Sok Sopheak**
 
 ---
-## 📌 Sections
-
-### 🏠 Home
-![Home](home.png)
-
-### 🐶 Pets
-![Pets](pets.png)
-
-### 💳 Payment
-![Payment](payment.png)
-
-ayment
-![Payment](payment.png)
-
+![Home](pic/home.png)
+![Pets](pic/pets.png)
+![Payment](pic/payment.png)
