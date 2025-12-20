@@ -48,3 +48,14 @@ The website is deployed using **GitHub Pages**.
 
 ## 📄 License
 This project is for **educational purposes**.
+## 📸 Screenshots
+
+### 🏠 Home
+![Home](pic/home.png)
+
+### 🐶 Pets
+![Pets](pic/pets.png)
+
+### 💳 Payment
+![Payment](pic/payment.png)
+
