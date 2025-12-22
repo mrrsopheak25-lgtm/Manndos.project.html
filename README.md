@@ -1,139 +1,68 @@
-index.html
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-</head>
-<body>
+  <title>Gamers</title>
+
   <style>
-      * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-      }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
 
-      body {
-        height: 100%;
-        overflow: hidden;
-        font-family: Arial, sans-serif;
-        background: #ae0b83;
-      }
+    body {
+      background: #a30a82;
+    }
 
-      .navbar {
-        width: 100%;
-        background: #d86cbd;
-        padding: 12px 40px;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        white-space: nowrap;
-      }
+    .navbar {
+      background: #d86cbd;
+      padding: 12px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
 
-      .logo {
-        color: rgb(255, 255, 255);
-        font-size: 24px;
-        font-weight: bold;
-        transition: 0.3s;
-      }
+    .logo {
+      color: #fff;
+      font-size: 24px;
+      font-weight: bold;
+    }
 
-      .logo:hover {
-        color: #0d92cf;
-      }
+    .menu a {
+      color: #fff;
+      margin: 0 12px;
+      text-decoration: none;
+      font-weight: 600;
+    }
 
-      .menu {
-        display: flex;
-        gap: 30px;
-      }
+    .search-box input {
+      padding: 8px 12px;
+      border-radius: 6px;
+      border: none;
+    }
+  </style>
+</head>
 
-      .menu a {
-        color: white;
-        text-decoration: none;
-        font-size: 16px;
-        font-weight: 600;
-        transition: 0.3s;
-      }
+<body>
 
-      .menu a:hover {
-        color: #0d92cf;
-      }
+  <div class="navbar">
+    <div class="logo">Gammers</div>
 
-      .search-box {
-        display: flex;
-        align-items: center;
-        background: white;
-        border-radius: 5px;
-        padding: 4px 10px;
-        transition: 0.3s;
-      }
-
-      .search-box:hover {
-        border: 2px solid #5ab3ff;
-      }
-
-      .search-box input {
-        border: none;
-        outline: none;
-        padding: 4px;
-      }
-
-      @media (max-width: 900px) {
-        .navbar {
-          padding: 10px 20px;
-        }
-
-        .menu {
-          gap: 18px;
-        }
-
-        .menu a {
-          font-size: 14px;
-        }
-
-        .logo {
-          font-size: 20px;
-        }
-
-        .search-box input {
-          width: 90px;
-        }
-      }
-
-      @media (max-width: 600px) {
-        .menu {
-          gap: 10px;
-        }
-
-        .menu a {
-          font-size: 12px;
-        }
-
-        .logo {
-          font-size: 18px;
-        }
-
-        .search-box input {
-          width: 70px;
-        }
-      }
-    </style>
-  </head>
-  <body>
-    <div class="navbar">
-      <div class="logo">Gammers</div>
-
-      <div class="menu">
-        <a href="#">Home</a>
-        <a href="#">About</a>
-        <a href="#">Games</a>
-        <a href="#">Tournaments</a>
-        <a href="#">Contact</a>
-      </div>
-
-      <div class="search-box">
-        <input type="text" placeholder="Search Games " />
-      </div>
+    <div class="menu">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Games</a>
+      <a href="#">Tournaments</a>
+      <a href="#">Contact</a>
     </div>
-  </body>
+
+    <div class="search-box">
+      <input type="text" placeholder="Search Games">
+    </div>
+  </div>
+
+</body>
 </html>
